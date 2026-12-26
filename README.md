@@ -1,5 +1,8 @@
 # Minimalist Resume Builder
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize profile, experience, education, skills & styles
 
 Create a crisp, modern, single-page resume right in your browser—no layout software or sign-up required. **Minimalist Resume Builder** features a balanced two-column editorial design with a signature center diamond spine, vector contact icons, 5-diamond language meters, role sample presets, and 100% vector PDF export sized cleanly for US Letter or A4 printing.
